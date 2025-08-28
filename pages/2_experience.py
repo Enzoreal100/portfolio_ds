@@ -51,4 +51,4 @@ with col_foto:
     st.write("")
     st.write("")
     st.write("")
-    st.image("assets\eu.jpg", caption="Esse sou eu :)", width=250)
+    st.image("assets/eu.jpg", caption="Esse sou eu :)", width=250)
